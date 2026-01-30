@@ -1,0 +1,1 @@
+&mut dyn for<'a, 'b> FnMut(&'a eframe::egui::Ui, &'b (dyn eframe::egui::TextBuffer + 'b), f32) -> Arc<eframe::egui::Galley>

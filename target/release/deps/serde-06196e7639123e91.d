@@ -1,0 +1,14 @@
+D:\Technical Projects\ArcVyn\target\release\deps\serde-06196e7639123e91.d: C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\Technical\ Projects\ArcVyn\target\release\build\serde-f438d2ce7401d8f7\out/private.rs
+
+D:\Technical Projects\ArcVyn\target\release\deps\libserde-06196e7639123e91.rlib: C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\Technical\ Projects\ArcVyn\target\release\build\serde-f438d2ce7401d8f7\out/private.rs
+
+D:\Technical Projects\ArcVyn\target\release\deps\libserde-06196e7639123e91.rmeta: C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\Technical\ Projects\ArcVyn\target\release\build\serde-f438d2ce7401d8f7\out/private.rs
+
+C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs:
+C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs:
+C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs:
+C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs:
+C:\Users\Arun\ Hariharan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs:
+D:\Technical\ Projects\ArcVyn\target\release\build\serde-f438d2ce7401d8f7\out/private.rs:
+
+# env-dep:OUT_DIR=D:\\Technical Projects\\ArcVyn\\target\\release\\build\\serde-f438d2ce7401d8f7\\out
